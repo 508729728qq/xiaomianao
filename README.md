@@ -3,6 +3,19 @@
 > 一个人 + 一个 AI，把桌面宠物接进直播间的工程记录。
 > 备选标题：《我用一个 AI 桌宠给自己做直播，她把我软件写崩了》《一个人 + 一个 AI，把桌宠接进直播间：我踩了 7 个坑》
 
+
+---
+
+## 下载 / Download
+
+| 文件 | 说明 |
+|---|---|
+| [xiaomianao-Setup-0.1.0.exe](https://github.com/508729728qq/xiaomianao/releases/latest/download/xiaomianao-Setup-0.1.0.exe) | 安装版（推荐） |
+| [xiaomianao-0.1.0-portable.exe](https://github.com/508729728qq/xiaomianao/releases/latest/download/xiaomianao-0.1.0-portable.exe) | 免安装版 |
+| [xiaomianao-0.1.0-win.zip](https://github.com/508729728qq/xiaomianao/releases/latest/download/xiaomianao-0.1.0-win.zip) | 完整包（DSH 桥接插件自举安装用） |
+
+首次运行若提示「已保护你的电脑」→ 点「更多信息」→「仍要运行」（未做代码签名）。
+不需要账号；数据存在 `%APPDATA%\小棉袄`，卸载不删档。
 ---
 
 ## 0. 事故
